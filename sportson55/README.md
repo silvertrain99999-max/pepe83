@@ -34,6 +34,8 @@ assert package_price(168000, 12, 1) == 14000
 
 ## 파크툴 상품관리·검색정보 운영 기록
 
+- [2026-11-24 재고·가격 점검 및 품절 변경 결과](PARKTOOL_PM_20261124.md)
+- [2026-11-24 수량 변경 34건 CSV](PARKTOOL_STOCK_CHANGES_20261124.csv)
 - [2026-11-09 PM·PE 작업 결과와 운영 기준](PARKTOOL_PM_PE_20261109.md)
 - [파크툴 구조화 작업 기준(JSON)](parktool-workflow.json)
 
