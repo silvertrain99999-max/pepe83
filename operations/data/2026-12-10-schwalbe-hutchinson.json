@@ -1,0 +1,433 @@
+{
+  "record_date": "2026-12-10",
+  "scope": "오늘 작업 기록 요약, 실시간 재점검 아님",
+  "schwalbe": {
+    "date": "2026-12-10",
+    "brand": "SCHWALBE",
+    "supplier": "웰튠",
+    "supplier_url": "https://www.welltuned.co.kr/goods/goods_list.php?cateCd=001001",
+    "store_stock": 0,
+    "stock_rule": {
+      "available": 5,
+      "unavailable": 0
+    },
+    "stock_option_audit": {
+      "cafe24": 39,
+      "smartstore": 36,
+      "status": "completed"
+    },
+    "changes": [
+      {
+        "channel": "cafe24",
+        "product_id": "11799",
+        "product": "빅 애플 퍼포먼스",
+        "option": "16X2.00 블랙",
+        "before": 0,
+        "after": 5,
+        "verified": true
+      },
+      {
+        "channel": "cafe24",
+        "product_id": "5692",
+        "product": "마라톤 레이서",
+        "option": "16X1⅓",
+        "before": 0,
+        "after": 5,
+        "selling_before": "판매안함",
+        "selling_after": "판매함",
+        "verified": true
+      },
+      {
+        "channel": "cafe24",
+        "product_id": "5692",
+        "product": "마라톤 레이서",
+        "option": "18X1.50",
+        "before": 0,
+        "after": 5,
+        "selling_before": "판매안함",
+        "selling_after": "판매함",
+        "verified": true
+      },
+      {
+        "channel": "cafe24",
+        "product_id": "5700",
+        "product": "마라톤 플러스",
+        "option": "28X1.40-700X35C",
+        "before": 5,
+        "after": 0,
+        "verified": true
+      },
+      {
+        "channel": "smartstore",
+        "product_id": "2120972460",
+        "edit_id": "2120188766",
+        "product": "마라톤 플러스",
+        "option_id": "6446857265",
+        "option": "28X1.40-700X35C",
+        "before": 5,
+        "after": 0,
+        "verified": true
+      },
+      {
+        "channel": "smartstore",
+        "product_id": "2120965016",
+        "edit_id": "2120181424",
+        "product": "마라톤 레이서",
+        "option_id": "10087014241",
+        "option": "16X1-1/3",
+        "before": 0,
+        "after": 5,
+        "verified": true
+      },
+      {
+        "channel": "smartstore",
+        "product_id": "2120965016",
+        "edit_id": "2120181424",
+        "product": "마라톤 레이서",
+        "option_id": "6446825872",
+        "option": "18X1.50",
+        "before": 0,
+        "after": 5,
+        "verified": true
+      }
+    ],
+    "smartstore_checked_product_ids": [
+      "13694781079",
+      "13694761128",
+      "13694674230",
+      "13694645532",
+      "13694341910",
+      "6501704664",
+      "6461851121",
+      "6461850210",
+      "6461849185",
+      "6403522217",
+      "6003747731",
+      "5906256191",
+      "5468193537",
+      "5041770378",
+      "5041749381",
+      "4822767661",
+      "4748599169",
+      "4693849464",
+      "4693823793",
+      "4693822558",
+      "4693821315",
+      "4544634084",
+      "4543710582",
+      "3220610452",
+      "3220599567",
+      "3220575217",
+      "3220565855",
+      "2121071507",
+      "2121035944",
+      "2120977279",
+      "2120972460",
+      "2120969233",
+      "2120968172",
+      "2120967095",
+      "2120965578",
+      "2120965016"
+    ],
+    "price_changes": [],
+    "price_audit_status": "completed",
+    "price_audit_notes": [
+      "카페24 39상품과 스토어팜 36상품의 기본 판매가 및 옵션 추가금 합산 가격을 웰튠 소비자가와 대조. 불일치 0건, 가격 수정 0건.",
+      "빅베티 26X2.40 및 구형 매직메리 29X2.40 본사 소비자가 각각 110000원 일치.",
+      "로켓론 애딕스 기본가 110000원, 27.5X2.80 옵션 +10000원으로 120000원 일치.",
+      "스토어팜 G-ONE 울트라바이트 5041770378 정가 98000원, 기존 10% 할인 88200원 유지.",
+      "스토어팜 빅 벤 플러스 4544634084 정가 46000원, 기존 10% 할인 41400원 유지."
+    ],
+    "preserved": [
+      "기존 가격",
+      "상세설명",
+      "SEO",
+      "배송",
+      "할인"
+    ],
+    "notes": [
+      "스토어팜 빅 애플 16X2.00은 기존 5개로 수정 불필요.",
+      "매직 메리 프로 두 옵션 27.5인치 확인.",
+      "루가노 II 엔듀런스 옵션 700X25C 블랙 확인.",
+      "허치슨 이구아나 매장재고 2개는 별도 브랜드로 ACC 엑셀에만 기재, 슈발베 매장재고와 합산하지 않음."
+    ]
+  },
+  "hutchinson": {
+    "date": "2026-12-10",
+    "brand": "HUTCHINSON",
+    "supplier": "나눅스",
+    "status": "completed",
+    "checked": {
+      "cafe24": 8,
+      "smartstore": 7
+    },
+    "stock_rule": {
+      "있음": 5,
+      "소량": 3,
+      "없음": 0
+    },
+    "changes": [
+      {
+        "channel": "cafe24",
+        "product_id": "6506",
+        "product": "이구아나 와이어비드",
+        "option": "29x2.00",
+        "action": "옵션 추가 및 매장재고 입력",
+        "stock": 2,
+        "item_code": "P0000JQF000B",
+        "selling": true,
+        "verified": true
+      }
+    ],
+    "user_completed": [
+      {
+        "channel": "smartstore",
+        "product_id": "2545016532",
+        "option": "29X2.00",
+        "option_id": "61106957287",
+        "stock": 2,
+        "verified": true
+      }
+    ],
+    "prices_changed": [],
+    "price_check": "기존 등록 규격은 옵션 가감금 포함 나눅스 소비자가 일치. 매장 29인치 이구아나는 본사 미등록이며 사용자가 설정한 스토어팜 27000원과 동일하게 카페24 추가금 0 적용.",
+    "stock_summary": [
+      {
+        "product": "퓨전5 퍼포먼스 TLR",
+        "options": "700X25/28/30",
+        "stock": "모두 0",
+        "price": 94000
+      },
+      {
+        "product": "투아렉 하드스킨",
+        "options": "블랙 700X45만 5, 나머지 등록 옵션 0",
+        "price": 79000
+      },
+      {
+        "product": "크라켄",
+        "stock": "모두 0",
+        "prices": {
+          "127TPI": 93000,
+          "사이드스킨66TPI": 74000,
+          "하드스킨66TPI": 103000
+        }
+      },
+      {
+        "product": "그리푸스 RLAB",
+        "stock": "모두 0",
+        "prices": {
+          "27.5X2.40": 97000,
+          "27.5X2.50": 97000,
+          "29X2.40": 97000,
+          "29X2.50": 107000
+        }
+      },
+      {
+        "product": "타이판 29X2.10",
+        "stock": 0,
+        "price": 75000
+      },
+      {
+        "product": "이구아나 폴딩 26X2.00",
+        "stock": 5,
+        "price": 45000
+      },
+      {
+        "product": "이구아나 와이어 26X2.00",
+        "stock": 5,
+        "price": 27000
+      },
+      {
+        "product": "이구아나 와이어 29X2.00",
+        "store_stock": 2,
+        "price": 27000
+      },
+      {
+        "product": "퓨전5 올시즌 TT 카페24 단독",
+        "stock": "700X23/25/28 모두 0",
+        "price": 65000
+      }
+    ],
+    "notes": [
+      "투아렉 신규 레인포스드+ 59000원 제품은 기존 하드스킨과 구별, 기존 옵션에 혼합하지 않음.",
+      "스토어팜 크라켄 10000원 및 29000원은 차감 표시 확인.",
+      "이구아나 매장 2개는 양 채널 공동 실물재고이며 합계 4개가 아님."
+    ]
+  },
+  "seo": {
+    "date": "2026-12-10",
+    "task": "오늘 상품관리한 슈발베·허치슨 검색최적화",
+    "status": "completed",
+    "counts": {
+      "cafe24": {
+        "schwalbe_checked_updated_verified": 39,
+        "hutchinson_checked_updated_verified": 8
+      },
+      "smartstore": {
+        "schwalbe_checked": 36,
+        "schwalbe_updated_verified": 4,
+        "hutchinson_updated_verified": 7
+      },
+      "total_checked": 90,
+      "total_updated": 58
+    },
+    "preservation": "SEO 작업에서 가격·옵션가격·재고·할인·배송·상세본문·이미지는 수정하지 않음",
+    "cafe24": {
+      "schwalbe_model_corrected_ids": [
+        "13788",
+        "13787",
+        "13786",
+        "13785",
+        "13784",
+        "12534",
+        "12495",
+        "12494",
+        "12493",
+        "12427",
+        "12279",
+        "12191",
+        "11799",
+        "11386",
+        "11043",
+        "10689",
+        "10686",
+        "10533",
+        "10532",
+        "9658",
+        "9657",
+        "9656",
+        "9655",
+        "9064",
+        "9063",
+        "7284",
+        "7282",
+        "7281",
+        "7280",
+        "7279",
+        "5769",
+        "5756",
+        "5703",
+        "5700",
+        "5698",
+        "5697",
+        "5695",
+        "5693",
+        "5692"
+      ],
+      "additional_name_seo_changes": {
+        "5703": "슈발베 인사이더 폴딩 실내 롤러 트레이너 타이어",
+        "12493": "슈발베 로켓론 퍼포먼스 TLR MTB 타이어",
+        "12494": "슈발베 레이싱 레이 퍼포먼스 TLR MTB 타이어"
+      },
+      "hutchinson_ids": [
+        "6506",
+        "13350",
+        "11551",
+        "11094",
+        "9256",
+        "7043",
+        "6507",
+        "6504"
+      ],
+      "hutchinson_changes": "상품명·모델명·SEO 제목·설명·키워드·이미지 Alt 보완, 저장 후 재열람 검증",
+      "verification": "47건 저장값 확인. 최초 6506 외 46건은 가격·재고 유지값도 별도 대조. 6506 가격·재고 입력은 변경하지 않음."
+    },
+    "smartstore": {
+      "schwalbe_updated": [
+        {
+          "id": "5041749381",
+          "name": "슈발베 G-ONE 스피드 에볼루션 TLE 그래블 타이어",
+          "verified": true
+        },
+        {
+          "id": "6461850210",
+          "name": "슈발베 레이싱 레이 퍼포먼스 TLR MTB 타이어",
+          "category": "스포츠/레저>자전거>자전거부품>타이어/튜브/보조바퀴",
+          "note": "최종 카테고리 미선택 저장 오류 해결",
+          "verified": true
+        },
+        {
+          "id": "4693823793",
+          "name": "슈발베 프로원 튜브타입 로드 타이어",
+          "verified": true
+        },
+        {
+          "id": "2120977279",
+          "name": "슈발베 인사이더 폴딩 실내 롤러 트레이너 타이어",
+          "verified": true
+        }
+      ],
+      "hutchinson_verified_ids": [
+        "9673553702",
+        "5135204149",
+        "4911819094",
+        "4604398901",
+        "2935243941",
+        "2545058595",
+        "2545016532"
+      ],
+      "hutchinson_changes": "상품명·전용 상품명·Page Title·Meta description 보완 및 재열람 검증",
+      "iguana_wire": "확인되지 않은 내일도착 태그 삭제. 기존 26·29인치 옵션에 맞춰 29인치 속성 추가. 옵션 수량은 유지."
+    },
+    "source_insider": "https://www.welltuned.co.kr/goods/goods_view.php?goodsNo=1000000056",
+    "excluded_new_uploads": {
+      "cafe24": [
+        "13897",
+        "13898"
+      ],
+      "smartstore": [
+        "13939623981",
+        "13939723232"
+      ],
+      "reason": "최초 90건 작업 범위에서 제외했으나 후속 신규 3종 작업에서 완료. new_products 참조."
+    },
+    "notes": "검색 설정 저장 완료를 의미하며 실제 검색 노출·순위 보장을 의미하지 않음."
+  },
+  "new_products": {
+    "date": "2026-12-10",
+    "status": "SEO 저장 및 재열람 검증 완료",
+    "products": [
+      {
+        "name": "슈발베 그린 마라톤 와이어 투어링 타이어",
+        "cafe24": "13897",
+        "smartstore": "13939623981",
+        "verified": true
+      },
+      {
+        "name": "슈발베 원 365 폴딩 로드 타이어",
+        "cafe24": "13898",
+        "smartstore": "13939723232",
+        "verified": true
+      },
+      {
+        "name": "슈발베 스마트 샘 애딕스 와이어 MTB 타이어",
+        "cafe24": "13899",
+        "smartstore": "13939765777",
+        "verified": true
+      }
+    ],
+    "changes": {
+      "cafe24": "모델명·SEO 제목·설명·키워드·이미지 Alt 수정. 복사된 매직 메리/루가노/마라톤 플러스 정보 제거.",
+      "smartstore": "Page Title·Meta description 수정. 원365의 루가노 II 정보 제거. 스마트 샘 MTB타이어 태그 추가.",
+      "unchanged": "SEO 단계에서는 가격·옵션·재고·할인·배송·상세본문·이미지 유지. 후속 옵션·재고 정정은 option_corrections 참조."
+    },
+    "checks": {
+      "cafe24": "3건 검색정보 및 가격·재고 유지값 확인",
+      "smartstore": "3건 검색정보 재열람 확인. 가격값은 도구에서 redacted로 표시되어 숫자 비교 불가. 가격·재고 입력란은 수정하지 않음."
+    },
+    "option_review_needed": [],
+    "sources": [
+      "https://www.welltuned.co.kr/goods/goods_view.php?goodsNo=1000000941",
+      "https://www.welltuned.co.kr/goods/goods_view.php?goodsNo=1000000965",
+      "https://www.welltuned.co.kr/goods/goods_view.php?goodsNo=1000000772"
+    ],
+    "option_corrections": {
+      "date": "2026-12-10",
+      "status": "저장 확인 완료",
+      "one365": "양 채널 700X25C·28C·32C, 블랙-리플렉스. 카페24 23C를 누락된 32C로 정정하고 재고 0·판매안함. 스토어팜 23C 제거 및 25·28·32C 색상 정정. 25C·28C 각각 5개 유지, 32C 0개.",
+      "green_marathon": "카페24 13897: 27.5X1-1/4 → 27X1-1/4. 기존 추가금 5,000원·재고 0·판매안함 유지.",
+      "price": "가격 입력란 변경 없음",
+      "verification": "카페24 재열람으로 저장값 확인. 스토어팜 옵션행 확인 후 상품수정 완료 안내 확인."
+    }
+  }
+}
