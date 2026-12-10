@@ -429,5 +429,45 @@
       "price": "가격 입력란 변경 없음",
       "verification": "카페24 재열람으로 저장값 확인. 스토어팜 옵션행 확인 후 상품수정 완료 안내 확인."
     }
+  },
+  "challenger": {
+    "date": "2026-12-10",
+    "product": "허치슨 챌린저 레인포스드 튜브타입 로드 타이어 700C",
+    "source": "https://www.nnxsports.com/shop/goods/goods_view.php?goodsno=9255&category=005003002",
+    "smartstore": {
+      "product_id": "13939884972",
+      "edit_id": "13877857005",
+      "status": "저장 및 재열람 검증 완료",
+      "changes": [
+        "상품명 중복 로드 타이어 제거 및 700C 표기 정리",
+        "복사된 투아렉 Page Title·Meta description을 챌린저 사양으로 교체",
+        "로드타이어 태그 추가"
+      ],
+      "options": "블랙 700X25·28·30 및 블랙-탠사이드월 700X28, 각 5개 기존 유지",
+      "preserved": "가격·옵션·재고·할인·배송·상세본문·이미지 입력 변경 없음"
+    },
+    "cafe24": {
+      "product_id": "13900",
+      "status": "저장 및 재열람 검증 완료",
+      "changes": [
+        "상품명 700C 표기 정리",
+        "퓨전5 모델명·SEO를 챌린저로 정정",
+        "요약설명·검색어·메타 제목·설명·키워드·이미지 Alt 보완"
+      ],
+      "price": 49000,
+      "stocks": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "preserved": "가격·옵션·재고·할인·배송·상세본문·이미지 유지"
+    }
+  },
+  "final_seo_totals": {
+    "updated": 66,
+    "unit": "채널별 등록 건수",
+    "checked": 98,
+    "breakdown": "기존 90/58 + 슈발베 신규 6/6 + 챌린저 2/2"
   }
 }
