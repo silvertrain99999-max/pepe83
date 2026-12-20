@@ -14,7 +14,7 @@
 
 ---
 
-# 주요 공급사 8곳
+# 주요 공급사 9곳
 
 [공급사 → 브랜드 → 코드 구조](suppliers/README.md)를 관리 진입점으로 사용합니다.
 
@@ -28,6 +28,7 @@
 | HLSC | TOPEAK |
 | [웰튠](https://www.welltuned.co.kr/) | SCHWALBE |
 | [로잉 컴퍼니](https://www.therowing.com/) | 하위 브랜드 미지정 |
+| [언노운](https://unknownbikestore.com/) | 하위 브랜드 미지정 |
 
 공급사별 설정은 `suppliers/*.json`, 연결 확인은 `suppliers/router.py`입니다. 기존 코드는 아래 경로에 유지합니다. 미구현 공급사는 임의 규칙을 적용하지 않고 보류합니다.
 
