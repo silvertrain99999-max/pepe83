@@ -77,7 +77,7 @@ python -m unittest discover -s suppliers -p "test_*.py" -v
 
 
 
-주요 공급사는 총 8곳입니다. 기존 6곳은 설정파일로 관리하며 웰튠과 로잉 컴퍼니는 목록에 등록했습니다. 영업상 최신 취급 브랜드 전체 목록이라고 단정하지 않습니다.
+주요 공급사는 총 9곳입니다. 기존 6곳은 설정파일로 관리하며 웰튠, 로잉 컴퍼니, 언노운은 목록에 등록했습니다. 영업상 최신 취급 브랜드 전체 목록이라고 단정하지 않습니다.
 
 
 
@@ -104,3 +104,7 @@ python -m unittest discover -s suppliers -p "test_*.py" -v
 ## 로잉 컴퍼니
 - 구분: 주요 공급사
 - 공식 사이트: https://www.therowing.com/
+
+## 언노운
+- 구분: 주요 공급사
+- 공식 사이트: https://unknownbikestore.com/
