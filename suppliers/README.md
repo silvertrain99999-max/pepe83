@@ -105,6 +105,12 @@ python -m unittest discover -s suppliers -p "test_*.py" -v
 - 구분: 주요 공급사
 - 공식 사이트: https://www.therowing.com/
 
+### 하위 브랜드
+- 엔진11 (ENGINE11) 픽시바이크
+
 ## 언노운
 - 구분: 주요 공급사
 - 공식 사이트: https://unknownbikestore.com/
+
+### 하위 브랜드
+- 언노운 (UNKNOWN) 픽시바이크
