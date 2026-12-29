@@ -14,11 +14,11 @@
 
 ---
 
-# 주요 공급사 9곳
+# 주요 공급처 관리 그룹 8개 (실제 공급사 9곳)
 
 [공급사 → 브랜드 → 코드 구조](suppliers/README.md)를 관리 진입점으로 사용합니다.
 
-| 공급사 | 관리 브랜드·범위 |
+| 공급처 관리 그룹 | 관리 브랜드·범위 |
 | --- | --- |
 | TREK | TREK Bike / ACC |
 | OD BIKE | MERIDA / TERN / 기타 ACC |
@@ -27,10 +27,11 @@
 | SPORTS55 | Park Tool / Finish Line |
 | HLSC | TOPEAK |
 | [웰튠](https://www.welltuned.co.kr/) | SCHWALBE |
-| [로잉 컴퍼니](https://www.therowing.com/) | 엔진11 (ENGINE11) 픽시바이크 |
-| [언노운](https://unknownbikestore.com/) | 언노운 (UNKNOWN) 픽시바이크 |
+| **FIXIE (픽시)** | [로잉 컴퍼니](https://www.therowing.com/) — ENGINE11 / [언노운](https://unknownbikestore.com/) — UNKNOWN |
 
-공급사별 설정은 `suppliers/*.json`, 연결 확인은 `suppliers/router.py`입니다. 기존 코드는 아래 경로에 유지합니다. 미구현 공급사는 임의 규칙을 적용하지 않고 보류합니다.
+FIXIE는 상품관리 그룹이며 로잉 컴퍼니와 언노운의 본사 조회·재고·가격 근거는 각각 구분합니다. 두 공급사 및 웰튠은 목록 등록 단계입니다.
+
+기존 6개 공급사별 설정은 `suppliers/*.json`, 연결 확인은 `suppliers/router.py`입니다. 기존 코드는 아래 경로에 유지합니다. 미구현 공급사는 임의 규칙을 적용하지 않고 보류합니다.
 
 ---
 
